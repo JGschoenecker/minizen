@@ -1,0 +1,63 @@
+/* Mini Zen Controls Styling */
+
+#minizen-controls {
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  z-index: 2147483647; /* Maximum z-index */
+  display: flex;
+  gap: 8px;
+  background: rgba(0, 0, 0, 0.8);
+  backdrop-filter: blur(10px);
+  border-radius: 8px;
+  padding: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+#minizen-controls button {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 6px;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: white;
+  transition: all 0.2s ease;
+}
+
+#minizen-controls button:hover {
+  background: rgba(255, 255, 255, 0.2);
+  border-color: rgba(255, 255, 255, 0.3);
+  transform: scale(1.05);
+}
+
+#minizen-controls button:active {
+  transform: scale(0.95);
+}
+
+#minizen-expand {
+  color: #4CAF50;
+}
+
+#minizen-close {
+  color: #f44336;
+}
+
+/* Smooth animations */
+#minizen-controls {
+  animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}

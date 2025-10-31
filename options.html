@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Zen Settings</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Mini Zen Settings</h1>
+      <p class="subtitle">Configure how Mini Zen handles links and windows</p>
+    </header>
+
+    <main>
+      <section class="settings-section">
+        <h2>External Links</h2>
+        <p class="description">Control how links opened from outside the browser are handled</p>
+
+        <div class="setting-item">
+          <input type="checkbox" id="autoMiniWindow" name="autoMiniWindow">
+          <label for="autoMiniWindow">
+            <span class="label-text">Automatically open external links in Mini Zen windows</span>
+            <span class="label-description">Links clicked from other apps (Slack, Email, etc.) will open in compact mini windows</span>
+          </label>
+        </div>
+
+        <div class="setting-item">
+          <input type="checkbox" id="singleTabOnly" name="singleTabOnly">
+          <label for="singleTabOnly">
+            <span class="label-text">Only for single-tab windows</span>
+            <span class="label-description">Only convert to mini window if it's a new window with a single tab</span>
+          </label>
+        </div>
+
+        <div class="setting-item">
+          <input type="checkbox" id="focusMiniWindow" name="focusMiniWindow">
+          <label for="focusMiniWindow">
+            <span class="label-text">Focus mini windows automatically</span>
+            <span class="label-description">When enabled, mini windows will take focus. When disabled, they'll open in the background so you can stay in your current app</span>
+          </label>
+        </div>
+      </section>
+
+      <section class="settings-section">
+        <h2>Window Size</h2>
+        <p class="description">Customize the size of mini windows</p>
+
+        <div class="setting-item size-inputs">
+          <div class="input-group">
+            <label for="windowWidth">Width (px)</label>
+            <input type="number" id="windowWidth" name="windowWidth" min="300" max="1920" value="400">
+          </div>
+
+          <div class="input-group">
+            <label for="windowHeight">Height (px)</label>
+            <input type="number" id="windowHeight" name="windowHeight" min="400" max="1080" value="600">
+          </div>
+        </div>
+      </section>
+
+      <div class="actions">
+        <button id="saveButton" class="primary-button">Save Settings</button>
+        <button id="resetButton" class="secondary-button">Reset to Defaults</button>
+        <span id="saveStatus" class="save-status"></span>
+      </div>
+    </main>
+  </div>
+
+  <script src="options.js"></script>
+</body>
+</html>
